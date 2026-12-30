@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 2,
+  "id": "vscode-dark-2026-theme",
+  "publisher": "sharaneshwar",
+  "name": "VS Code Dark 2026 for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Unofficial port of VS Code's Dark 2026 default theme for Orca, with a matching app theme and terminal palette.",
+  "license": "MIT",
+  "repository": "https://github.com/Sharaneshwar/orca-vscode-dark-2026-theme",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "vs-code-dark-2026",
+        "title": "VS Code Dark 2026",
+        "path": "themes/vs-code-dark-2026.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "vs-code-dark-2026",
+        "title": "VS Code Dark 2026",
+        "path": "terminal/vs-code-dark-2026.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
